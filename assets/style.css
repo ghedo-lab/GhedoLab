@@ -130,7 +130,7 @@ nav a { white-space: nowrap; }
 .btn-ghost:hover { border-color: var(--accent); }
 
 /* ---------- Page hero (subpages) ---------- */
-.page-hero { padding: 60px 0 44px; }
+.page-hero { padding: 48px 0 36px; }
 .page-hero .eyebrow-link { font-size: 13.5px; color: var(--text-muted); text-decoration: none; }
 .page-hero .eyebrow-link:hover { text-decoration: underline; }
 .page-hero h1 { font-size: clamp(30px, 4.5vw, 44px); line-height: 1.1; margin: 14px 0 16px; }
@@ -277,6 +277,10 @@ a.product-card:hover { border-color: var(--accent); }
 .is-upcoming .status-pill { background: transparent; border: 1px solid var(--border); color: var(--text-muted); }
 .product-link { font-weight: 600; font-size: 14.5px; color: var(--accent); text-decoration: none; }
 .product-card .product-link:hover { text-decoration: underline; }
+.product-title-link { color: inherit; text-decoration: none; }
+.product-title-link:hover { color: var(--accent); }
+.product-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 18px; margin-top: 6px; }
+.product-actions .gp-badge img { height: 48px; }
 
 /* Riquadro "in lavorazione" sotto le tabelle delle versioni. */
 .wip-note {
@@ -289,7 +293,8 @@ a.product-card:hover { border-color: var(--accent); }
 /* ---------- Logo GhedoLab (assets/ghedolab/: per ora segnaposto) ---------- */
 .footer-brand { display: inline-flex; align-items: center; gap: 8px; }
 .footer-brand img { width: 20px; height: 20px; }
-.hero-logo { display: block; width: 72px; height: 72px; margin-bottom: 20px; }
+.hero-logo { display: block; width: 60px; height: 60px; margin-bottom: 16px; }
+#prodotti { padding-top: 36px; }
 /* Da telefono stretto resta solo il logo anche nell'intestazione GhedoLab (la regola
    .wordmark-text più sopra ha la precedenza su quella a 420px vicino all'header). */
 @media (max-width: 420px) { .wordmark.wordmark-text { font-size: 0; } }
