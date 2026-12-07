@@ -8,6 +8,8 @@
 <meta name="description" content="Quali dati tratta Elekit e perché: manuali, documenti e note restano sul tuo telefono; nessuna pubblicità.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://ghedolab.com/elekit/privacy/">
+<link rel="alternate" hreflang="it" href="https://ghedolab.com/elekit/privacy/">
+<link rel="alternate" hreflang="en" href="https://ghedolab.com/en/elekit/privacy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GhedoLab">
 <meta property="og:title" content="Informativa sulla Privacy — Elekit | GhedoLab">
@@ -48,19 +50,18 @@
   <section class="page-hero" style="padding-bottom:0;">
     <a href="../" class="eyebrow-link">← Torna a Elekit</a>
     <h1>Informativa sulla Privacy di Elekit</h1>
+    <p class="lang-switch"><a href="../../en/elekit/privacy/" hreflang="en" lang="en">English version</a></p>
   </section>
 
   <section style="padding-top:32px;">
     <div class="legal-prose">
-      <div class="legal-note"><strong>BOZZA da rileggere, non pubblicata.</strong> Rivista il 7/12/2026 sul codice di Elekit 1.1.1 (<code>main</code>). Prima di pubblicare servono queste scelte e verifiche:
+      <div class="legal-note"><strong>BOZZA da rileggere, non pubblicata.</strong> Rivista il 7/12/2026 sul codice di Elekit 1.1.1 (<code>main</code>) e sulle scelte di Nicholas. Prima di pubblicare:
         <ul>
-          <li>Lo script Google dei ticket <em>pubblicato</em> è diverso da quello nel repository (l'app gestisce ancora le sue risposte nel vecchio formato): verificare se manda un avviso Telegram o altro, e se gli screenshot vengono salvati su Google Drive. Se c'è Telegram, va aggiunto alla sezione 4 e ai trasferimenti.</li>
-          <li>Conservazione dei ticket: qui 12 mesi, come per WorkTracker.</li>
-          <li>Sentry riceve anche un campione del 10% di misure di prestazioni (<code>io.sentry.traces.sample-rate</code>): tenerlo e dichiararlo (come ora), oppure toglierlo dall'app come in WorkTracker e cancellare la frase nella tabella.</li>
-          <li>In Sentry, progetto <code>elekit_app</code>: attivare "Prevent Storing of IP Addresses" (Impostazioni → Security &amp; Privacy), su cui si basa la frase sull'indirizzo IP.</li>
-          <li>Il permesso di lettura dei file (Android 12 e precedenti) è dichiarato ma l'app non lo usa: va tolto dal Manifest. Qui non è elencato.</li>
-          <li>L'app non ha un collegamento a questa informativa: Google Play lo richiede dentro l'app, oltre che in Play Console.</li>
-          <li>Alla pubblicazione: togliere <code>noindex</code> e questo riquadro, mettere la data, aggiungere la pagina a <code>sitemap.xml</code>. L'app è anche in inglese: decidere se serve la traduzione.</li>
+          <li>Le segnalazioni passano dal servizio di GhedoLab su Fly.io, come in WorkTracker: il testo vale quando l'app Elekit, il servizio e il nuovo script Google saranno aggiornati (prompt pronti).</li>
+          <li>Sentry solo errori e arresti anomali, senza misure di prestazioni né sessioni: vale quando l'app sarà aggiornata.</li>
+          <li>In Sentry, progetto <code>elekit_app</code>: attivare "Prevent Storing of IP Addresses" (Settings → Projects → elekit_app → Security &amp; Privacy).</li>
+          <li>Il permesso di lettura dei file (Android 12 e precedenti) va tolto dall'app: qui non è elencato.</li>
+          <li>Alla pubblicazione: togliere <code>noindex</code> e questo riquadro (anche nella versione inglese), mettere la data, aggiungere le due pagine a <code>sitemap.xml</code>.</li>
         </ul>
       </div>
 
@@ -91,10 +92,11 @@
       <div class="table-scroll">
       <table>
         <tr><th>Servizio</th><th>Dati inviati</th><th>Quando</th><th>Perché e base giuridica</th></tr>
-        <tr><td>Sentry (rapporti sugli errori, server nell'UE in Germania)</td><td>Dati tecnici dell'errore (punto del codice in cui è avvenuto), modello del telefono, versione di Android e dell'app, un codice casuale dell'installazione non collegato alla tua identità e le ultime azioni tecniche prima dell'errore (ad esempio quale schermata era aperta); per circa un caso su dieci anche i tempi di caricamento delle schermate. L'indirizzo IP serve solo a consegnare il rapporto e non viene salvato. Nessun documento, foto, screenshot o testo inserito da te</td><td>Automaticamente, quando l'app va in errore o si blocca. Attivo all'installazione: puoi disattivarlo in Impostazioni → Privacy</td><td>Trovare e correggere i difetti — legittimo interesse</td></tr>
-        <tr><td>Segnalazioni e ticket (Google Apps Script, Fogli Google e Google Drive, Google)</td><td>Categoria e testo della segnalazione, data e ora, versione dell'app, versione di Android e modello del telefono; un'immagine (ad esempio uno screenshot) solo se scegli di allegarla</td><td>Solo quando invii tu una segnalazione da Impostazioni → Supporto e Segnalazioni</td><td>Assistenza e gestione delle richieste — contratto</td></tr>
+        <tr><td>Sentry (rapporti sugli errori, server nell'UE in Germania)</td><td>Dati tecnici dell'errore (punto del codice in cui è avvenuto), modello del telefono, versione di Android e dell'app, un codice casuale dell'installazione non collegato alla tua identità e le ultime azioni tecniche prima dell'errore (ad esempio quale schermata era aperta). Solo errori e arresti anomali: nessuna misura di prestazioni né statistica d'uso. L'indirizzo IP serve solo a consegnare il rapporto e non viene salvato. Nessun documento, foto, screenshot o testo inserito da te</td><td>Automaticamente, quando l'app va in errore o si blocca. Attivo all'installazione: puoi disattivarlo in Impostazioni → Privacy</td><td>Trovare e correggere i difetti — legittimo interesse</td></tr>
+        <tr><td>Segnalazioni (servizio di GhedoLab ospitato da Fly.io a Francoforte, UE, poi Google Apps Script e Telegram)</td><td>Categoria e testo della segnalazione, data e ora, versione dell'app, versione di Android e modello del telefono; un'immagine (ad esempio uno screenshot) solo se scegli di allegarla. Il servizio di GhedoLab le inoltra a uno script Google che le registra in un foglio di GhedoLab e salva l'immagine in una cartella privata di Google Drive; lo sviluppatore riceve su Telegram solo un avviso con la categoria e il numero della segnalazione, senza testo né dati personali</td><td>Solo quando invii tu una segnalazione da Impostazioni → Supporto e Segnalazioni</td><td>Assistenza e gestione delle richieste — contratto</td></tr>
       </table>
       </div>
+      <p><strong>Protezione da abusi.</strong> Per bloccare gli invii in massa, il servizio di GhedoLab conta per un'ora al massimo le segnalazioni arrivate da ogni indirizzo IP. Questi conteggi restano solo nella memoria del server e non vengono salvati. Base giuridica: legittimo interesse a proteggere il servizio.</p>
       <div class="legal-note">La segnalazione non contiene il tuo nome né la tua email, quindi non possiamo risponderti: se vuoi una risposta scrivi a <a href="mailto:info@ghedolab.com">info@ghedolab.com</a>. Prima di inviarla controlla che il testo e l'immagine non contengano dati che non vuoi condividere, ad esempio i documenti di un cliente.</div>
 
       <h3>Backup</h3>
@@ -119,7 +121,7 @@
       </ul>
 
       <h2>6. Trasferimenti fuori dall'Unione Europea</h2>
-      <p>I rapporti sugli errori sono conservati su server Sentry nell'UE. Sentry e Google (segnalazioni) sono aziende con sede negli Stati Uniti: gli eventuali trasferimenti verso di loro avvengono in base al <em>EU-U.S. Data Privacy Framework</em> o alle clausole contrattuali standard della Commissione Europea.</p>
+      <p>Il servizio di GhedoLab che riceve le segnalazioni si trova nell'UE, e i rapporti sugli errori sono conservati su server Sentry nell'UE. Sentry, Fly.io e Google (segnalazioni) sono aziende con sede negli Stati Uniti: gli eventuali trasferimenti verso di loro avvengono in base al <em>EU-U.S. Data Privacy Framework</em> o alle clausole contrattuali standard della Commissione Europea. Telegram (servizio con sede fuori dall'UE) riceve solo l'avviso di una nuova segnalazione, senza dati personali.</p>
 
       <h2>7. Nessuna pubblicità, nessuna vendita di dati</h2>
       <p>Elekit non contiene pubblicità né strumenti di tracciamento o di analisi del comportamento, e non vende né cede dati a terzi.</p>
