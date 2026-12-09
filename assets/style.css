@@ -365,3 +365,15 @@ html:not([data-theme="dark"]) .calc-card {
 }
 html:not([data-theme="dark"]) .legal-note { background: var(--accent-soft); }
 html:not([data-theme="dark"]) .icon-wrap { background: var(--accent-soft); }
+
+/* ---------- Tema chiaro: logo WorkTracker dentro il riquadro dell'icona dell'app ----------
+   Il segno azzurro su sfondo chiaro non risalta: nel tema chiaro lo mostriamo come
+   l'icona dell'app (riquadro arrotondato blu scuro, sfumatura di ic_launcher_background).
+   Nel tema scuro resta il solo segno, come prima. */
+html:not([data-theme="dark"]) img[src$="logo-mark.svg"] {
+  background: linear-gradient(135deg, #0a6bbf 0%, #13447c 32%, #192c54 66%, #1b2548 100%);
+  border-radius: 24%;
+  padding: 1px;
+  box-shadow: 0 2px 6px -2px rgba(15,23,42,0.35);
+}
+html:not([data-theme="dark"]) .product-top img[src$="logo-mark.svg"] { padding: 2px; }
