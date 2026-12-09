@@ -14,21 +14,26 @@
    con il tema, come l'icona reale dell'app.
    ========================================================================== */
 :root {
+  /* Tema chiaro: le sezioni "a contrasto" sono un azzurro molto tenue (non più blu
+     notte), così la pagina resta chiara dall'inizio alla fine. I colori dei testi
+     sono più scuri di un tono rispetto all'app per leggere bene su schermo. */
   --bg: #F8FAFC;               /* surface_alt (chiaro) */
-  --bg-contrast: #0F172A;      /* widget_bg_start: card scura per contrasto narrativo */
-  --bg-contrast-2: #1E293B;    /* widget_bg_end */
+  --bg-contrast: #EAF2FA;      /* fascia azzurra tenue per le sezioni a contrasto */
+  --bg-contrast-2: #DCEAF7;
   --surface-card: #FFFFFF;     /* surface (chiaro) */
   --text: #0F172A;             /* on_surface (chiaro) */
-  --text-on-contrast: #F1F5F9;
-  --text-muted: #64748B;       /* on_surface_muted (chiaro) */
-  --text-muted-on-contrast: #94A3B8;
+  --text-on-contrast: #0F172A;
+  --text-muted: #475569;       /* più leggibile di on_surface_muted su sfondo chiaro */
+  --text-muted-on-contrast: #475569;
   --accent: #0284C7;           /* primary (chiaro) */
-  --accent-bright: #38BDF8;    /* primary_accent — usato sempre per il logo */
+  --accent-bright: #0284C7;    /* azzurro per testi e icone: su chiaro serve il primary scuro */
+  --accent-soft: rgba(2,132,199,0.10);
   --on-accent-text: #FFFFFF;   /* testo sopra un bottone --accent */
-  --green: #4CAF50;            /* cat_ferie */
+  --green: #15803D;            /* verde leggibile su bianco */
   --border: rgba(15,23,42,0.12);
-  --border-on-contrast: rgba(241,245,249,0.14);
+  --border-on-contrast: rgba(15,23,42,0.12);
   --header-bg: rgba(248,250,252,0.92);
+  --mock-shadow: 0 18px 40px -22px rgba(15,23,42,0.28);
 
   --logo-badge: #0F172A;
   --logo-mark: #38BDF8;
@@ -53,6 +58,8 @@
   --border: rgba(241,245,249,0.12);
   --border-on-contrast: rgba(241,245,249,0.14);
   --header-bg: rgba(15,23,42,0.88);
+  --accent-soft: rgba(56,189,248,0.16);
+  --mock-shadow: 0 20px 50px -20px rgba(12,24,48,0.5);
 }
 
 * { box-sizing: border-box; }
@@ -163,7 +170,7 @@ nav a { white-space: nowrap; }
 .tag {
   display: inline-block; font-size: 11.5px; font-weight: 600; padding: 3px 9px;
   border-radius: 100px; margin-left: 10px; vertical-align: middle;
-  background: rgba(56,189,248,0.18); color: var(--accent-bright);
+  background: var(--accent-soft); color: var(--accent-bright);
 }
 
 /* ---------- Feature detail blocks ---------- */
@@ -233,6 +240,7 @@ footer { padding: 48px 0 40px; border-top: 1px solid var(--border); }
 .legal-prose h2:first-child { margin-top: 0; }
 .legal-prose h3 { font-size: 16.5px; margin: 24px 0 10px; }
 .legal-prose p, .legal-prose li { color: var(--text-muted); font-size: 15.5px; }
+.legal-prose strong { color: var(--text); }
 .legal-prose ul { padding-left: 20px; }
 .legal-updated { font-size: 13px; color: var(--text-muted); margin-bottom: 40px; }
 .legal-prose table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14px; }
@@ -272,7 +280,7 @@ a.product-card:hover { border-color: var(--accent); }
 }
 .status-pill {
   font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 100px;
-  background: rgba(56,189,248,0.16); color: var(--accent-bright);
+  background: var(--accent-soft); color: var(--accent-bright);
 }
 .is-upcoming .status-pill { background: transparent; border: 1px solid var(--border); color: var(--text-muted); }
 .product-link { font-weight: 600; font-size: 14.5px; color: var(--accent); text-decoration: none; }
@@ -347,3 +355,13 @@ a.product-card:hover { border-color: var(--accent); }
 .footer-links .footer-social { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; margin: -5px 0; border-radius: 8px; }
 .footer-links .footer-social:hover { color: var(--accent); text-decoration: none; }
 .footer-links .footer-social:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- Tema chiaro: riquadri dimostrativi (orologio, calcolo) ----------
+   Nel tema chiaro le schede finte dell'app diventano bianche con bordo, come le
+   altre schede del sito; nel tema scuro restano come prima. */
+html:not([data-theme="dark"]) .clock-card,
+html:not([data-theme="dark"]) .calc-card {
+  background: var(--surface-card); border: 1px solid var(--border); box-shadow: var(--mock-shadow);
+}
+html:not([data-theme="dark"]) .legal-note { background: var(--accent-soft); }
+html:not([data-theme="dark"]) .icon-wrap { background: var(--accent-soft); }
