@@ -21,14 +21,16 @@ home di GhedoLab, le pagine dei prodotti, l'informativa privacy e i termini d'us
 | `/worktracker/` | Home, `funzionalita/` e `prezzi/` (titolo "Versioni") di WorkTracker |
 | `/privacy/` | Informativa privacy di WorkTracker. **Indirizzo fisso**: lo apre l'app |
 | `/en/privacy/` | Traduzione inglese dell'informativa |
+| `/elekit/privacy/`, `/en/elekit/privacy/` | Informativa privacy di Elekit, italiano e inglese. **Indirizzi fissi** |
 | `/elekit/` | Pagina di Elekit con lista d'attesa |
 | `/termini/` | Termini d'uso di WorkTracker |
 | `/funzionalita/`, `/prezzi/` | Solo rinvii ai nuovi indirizzi sotto `/worktracker/` |
 | `404.html` | Pagina di errore, unica con percorsi assoluti (`/assets/...`) |
 | `assets/` | `style.css` condiviso, `theme.js`, icone, font in `assets/fonts/` |
 
-Elekit è "in lavorazione": scheda in home e pagina `/elekit/`. La sua informativa
-(`/elekit/privacy/`) si pubblica solo dopo la rilettura di Nicholas.
+Elekit è "in lavorazione": scheda in home e pagina `/elekit/`. La sua informativa è
+`/elekit/privacy/` (inglese `/en/elekit/privacy/`), **indirizzi fissi**: li apre l'app
+(Impostazioni → Privacy) e la scheda Play. Ogni modifica va riletta da Nicholas.
 
 ## Logo e immagini
 
