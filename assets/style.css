@@ -298,7 +298,7 @@ a.product-card:hover { border-color: var(--accent); }
 }
 .wip-note strong { color: var(--text); }
 
-/* ---------- Logo GhedoLab (assets/ghedolab/: per ora segnaposto) ---------- */
+/* ---------- Logo GhedoLab (assets/ghedolab/, versione del 21/12/2026) ---------- */
 .footer-brand { display: inline-flex; align-items: center; gap: 8px; }
 .footer-brand img { width: 20px; height: 20px; }
 .hero-logo { display: block; width: 60px; height: 60px; margin-bottom: 16px; }
