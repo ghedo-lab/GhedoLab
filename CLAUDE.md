@@ -34,8 +34,10 @@ Elekit è "in lavorazione": scheda in home e pagina `/elekit/`. La sua informati
 
 ## Logo e immagini
 
-**Logo GhedoLab** (bozza del 20/11/2026, fonte `brand/ghedolab/` nel repository WorkTracker,
-con un LEGGIMI). Quando arriva il definitivo si sostituiscono i file con lo stesso nome.
+**Logo GhedoLab** (versione aggiornata del 21/12/2026: file vettoriali di Nicholas, sette
+varianti SVG e PNG, copia nella cartella del progetto `brand-ghedolab/`). Sul sito si usano la
+variante arancione solo simbolo (`logo ghedolab-03`) e, per l'immagine Open Graph, la `-01`
+con la scritta resa bianca. Per un nuovo aggiornamento si sostituiscono i file con lo stesso nome.
 Regola di Nicholas: il logo con la scritta "GhedoLab" solo dove serve il nome (immagine
 Open Graph); altrove solo il simbolo.
 
